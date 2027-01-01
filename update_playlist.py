@@ -1,7 +1,7 @@
 import json
 import subprocess
 
-PLAYLIST_URL = "https://www.youtube.com/@ShauntheSheepOfficial/playlists"
+PLAYLIST_URL = "https://www.youtube.com/watch?v=Tet0GDaIAGs&list=PLUlnvCyZAcjo"
 OUTPUT_FILE = "playlist.w3u"
 
 def fetch_youtube_playlist(url):
